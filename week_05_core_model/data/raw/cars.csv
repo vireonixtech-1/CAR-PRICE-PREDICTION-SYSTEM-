@@ -1,0 +1,11 @@
+car_id,make_model,year,km_driven,fuel_type,transmission,brand_tier,price
+CAR01,Maruti Swift,2019,45000,Petrol,Manual,Budget,480000
+CAR02,Hyundai Creta,2021,28000,Diesel,Automatic,Midrange,1150000
+CAR03,Honda City,2018,62000,Petrol,Manual,Midrange,620000
+CAR04,Toyota Innova,2020,55000,Diesel,Manual,Midrange,1650000
+CAR05,BMW 3 Series,2017,72000,Petrol,Automatic,Luxury,1850000
+CAR06,Tata Tiago,2022,15000,Petrol,Manual,Budget,540000
+CAR07,Kia Seltos,2021,32000,Diesel,Automatic,Midrange,1280000
+CAR08,Mercedes C-Class,2016,85000,Diesel,Automatic,Luxury,1950000
+CAR09,Mahindra XUV700,2023,12000,Diesel,Automatic,Midrange,1900000
+CAR10,Renault Kwid,2019,50000,Petrol,Manual,Budget,310000
